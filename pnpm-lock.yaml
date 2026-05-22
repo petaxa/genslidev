@@ -43,6 +43,9 @@ importers:
       vite-plus:
         specifier: 'catalog:'
         version: 0.1.22(@voidzero-dev/vite-plus-core@0.1.22(typescript@5.6.3))(typescript@5.6.3)
+      vitest:
+        specifier: npm:@voidzero-dev/vite-plus-test@latest
+        version: '@voidzero-dev/vite-plus-test@0.1.22(@voidzero-dev/vite-plus-core@0.1.22(typescript@5.6.3))(typescript@5.6.3)'
       vue-tsc:
         specifier: ^3.0.0
         version: 3.3.1(typescript@5.6.3)
